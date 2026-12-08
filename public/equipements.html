@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>It Manager - Parc informatique</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <header>
+        <h1 id="titre-h1"><span id="titre">IT</span> <span id="titre-manager">MANAGER</span></h1>
+    </header>
+    <div class="layout">
+        <nav id="nav-bar">
+            <p>ESPACE DE TRAVAIL</p>
+            <div id="button">
+            <a href="index.html" class="button" id="accueil"><i data-lucide="home"></i>Accueil</a>
+            <a href="equipements.html" class="button active" id="equipements"><i data-lucide="monitor"></i>Équipements</a>
+            <a href="collaborateurs.html" class="button" id="collaborateurs"><i data-lucide="users"></i>Collaborateurs & Affectations</a>
+            <a href="tickets.html" class="button" id="tickets"><i data-lucide="ticket"></i>Tickets</a>
+            <a href="logiciels.html" class="button" id="logiciels"><i data-lucide="layout-grid"></i>Logiciels</a>
+            </div>
+        <div class="nav-footer">
+            <p class="nav-title">IT MANAGER</p>
+            <p class="nav-subtitle">Gestion de parc informatique</p>
+            <p class="nav-version">Version 1.01</p>
+        </div>
+        </nav>
+
+
+
+
+        <!--IA-->
+<main class="main-content">
+  <!-- 1. En-tête de page + boutons d'action -->
+  <div class="page-header">
+    <div>
+      <h1>Équipements</h1>
+      <p class="subtitle">Gestion de l'inventaire des équipements</p>
+    </div>
+    <div class="header-actions">
+      <button class="btn-secondary"><i data-lucide="download"></i> Exporter</button>
+      <button class="btn-primary"><i data-lucide="plus"></i> Ajouter un équipement</button>
+    </div>
+  </div>
+
+  <!-- 2. Les 4 cartes de statistiques -->
+  <div class="stats-grid">
+    <div class="stat-card">
+      <div>
+        <span class="stat-label">Total des équipements</span>
+        <strong class="stat-value">128</strong>
+      </div>
+      <div class="stat-icon blue"><i data-lucide="monitor"></i></div>
+    </div>
+
+    <div class="stat-card">
+      <div>
+        <span class="stat-label">En service</span>
+        <strong class="stat-value">92</strong>
+      </div>
+      <div class="stat-icon green"><i data-lucide="check-circle"></i></div>
+    </div>
+
+    <div class="stat-card">
+      <div>
+        <span class="stat-label">Disponibles</span>
+        <strong class="stat-value">24</strong>
+      </div>
+      <div class="stat-icon blue"><i data-lucide="box"></i></div>
+    </div>
+
+    <div class="stat-card">
+      <div>
+        <span class="stat-label">En maintenance</span>
+        <strong class="stat-value">9</strong>
+      </div>
+      <div class="stat-icon orange"><i data-lucide="wrench"></i></div>
+    </div>
+  </div>
+
+  <!-- 3. Barre de recherche et filtres -->
+  <div class="filters-bar">
+    <div class="search-box">
+      <i data-lucide="search"></i>
+      <input type="text" placeholder="Rechercher un nom, un n° de série..." />
+    </div>
+    <select><option>Toutes les catégories</option></select>
+    <select><option>Tous les états</option><option>En service</option><option>Disponible</option><option>Maintenance</option></select>
+    <select><option>Tous les sites</option></select>
+    <button class="btn-filter">Filtres</button>
+  </div>
+
+  <!-- 4. Tableau du matériel -->
+  <div class="table-card">
+    <div class="table-header">
+      <div class="table-title">
+        <h2>Tout le matériel</h2>
+        <span class="badge-count">128</span>
+      </div>
+      <span class="last-update">Dernière mise à jour : aujourd'hui, 09:41</span>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th><input type="checkbox" /></th>
+          <th>Équipement</th>
+          <th>Caractéristiques</th>
+          <th>État</th>
+          <th>Site</th>
+          <th>Collaborateur</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><input type="checkbox" /></td>
+          <td>
+            <strong>Dell Latitude 5440</strong>
+            <span class="sub-text">PC-2024-001 · Portable</span>
+          </td>
+          <td>
+            <span>Intel Core i5 · 16 Go</span>
+            <span class="sub-text">SSD 512 Go · Windows 11</span>
+          </td>
+          <td><span class="status-badge service">En service</span></td>
+          <td>Paris</td>
+          <td>Marie Dupont</td>
+          <td><button class="btn-edit"><i data-lucide="pencil"></i> Modifier</button></td>
+        </tr>
+        <tr>
+          <td><input type="checkbox" /></td>
+          <td>
+            <strong>Dell UltraSharp U2723QE</strong>
+            <span class="sub-text">MON-2023-042 · Écran</span>
+          </td>
+          <td>
+            <span>27 pouces · 4K UHD IPS</span>
+            <span class="sub-text">USB-C Hub · 60 Hz</span>
+          </td>
+          <td><span class="status-badge disponible">Disponible</span></td>
+          <td>Paris</td>
+          <td><span class="sub-text">Non affecté</span></td>
+          <td><button class="btn-edit"><i data-lucide="pencil"></i> Modifier</button></td>
+        </tr>
+        <tr>
+          <td><input type="checkbox" /></td>
+          <td>
+            <strong>HP EliteBook 840 G9</strong>
+            <span class="sub-text">PC-2023-089 · Portable</span>
+          </td>
+          <td>
+            <span>Intel Core i7 · 16 Go</span>
+            <span class="sub-text">SSD 512 Go · Windows 11</span>
+          </td>
+          <td><span class="status-badge maintenance">Maintenance</span></td>
+          <td>Bordeaux</td>
+          <td>Lucas Bernard</td>
+          <td><button class="btn-edit"><i data-lucide="pencil"></i> Modifier</button></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</main>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

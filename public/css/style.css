@@ -5,6 +5,14 @@
     font-family: "Inter", sans-serif;
 }
 
+.layout {
+    display: flex;
+}
+
+main {
+    flex: 1;
+}
+
 #titre {
     color: rgba(44, 117, 212, 1);
 }
@@ -14,7 +22,7 @@
 #button {
     display: flex;
     flex-direction: column;
-    gap: 30px;
+    gap: 12px;
 }
 #nav-bar {
     background-color: rgba(12, 19, 36, 1);
@@ -33,43 +41,72 @@
 #nav-bar a {
     color: #9ca3af;
     text-decoration: none;
+    align-items: center;
+    display: flex;
     font-size: 14px;
+    border-radius: 8px;
+    padding: 12px 14px;
+    gap: 12px;
+    transition: background-color 0.3s ease, color 0.3s ease;
 }
+
+#nav-bar a:hover {
+    background-color: #6b7280;
+    border-radius: 10px;
+}
+
+#nav-bar a.active {
+    background-color: rgba(44, 117, 212, 0.28);
+    color: #ffffff;
+    font-weight: 600;
+}
+
+#nav-bar a.active:hover {
+    background-color: rgba(99, 151, 219, 0.28);
+}
+
+#nav-bar a svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    margin-right: 10px;
+}
+
 #titre-h1 { 
     background-color: rgba(11, 17, 32, 1);
     min-height: 100px;
-   padding-left: 28px;
-   padding-top: 28px;
-   font-weight: 800;
-   font-size: 40px;
+    padding-left: 28px;
+    padding-top: 28px;
+    font-weight: 800;
+    font-size: 40px;
 }
     
 .nav-footer {
-  margin-top: 400px; 
-  padding-top: 16px;
-  border-top: 1px solid rgba(255, 255, 255, 0.15); 
+    margin-top: 400px; 
+    padding-top: 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.15); 
 }
 
 .nav-title {
-  color: #ffffff;
-  font-size: 13px;
-  font-weight: 700;
-  margin-bottom: 4px;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 4px;
 }
 
 .nav-footer .nav-subtitle,
 .nav-footer .nav-version {
-  color: #6b7280;
-  font-size: 11px;
-  margin-bottom: 4px;
+    color: #6b7280;
+    font-size: 11px;
+    margin-bottom: 4px;
 }
 #presentation {
-   background-color:rgba(241, 245, 249, 1) ;
-   display: flex; 
-   flex-direction: column; 
-   gap: 13px; 
-   padding: 32px;
-   border-left;: 1px solid rgba(241, 245, 249, 1);
+    background-color:rgba(241, 245, 249, 1) ;
+    display: flex; 
+    flex-direction: column; 
+    gap: 13px; 
+    padding: 32px;
+    border-left: 1px solid rgba(241, 245, 249, 1);
 }
 #bienvenue {
     color:rgba(12, 19, 36, 1);
@@ -82,9 +119,242 @@
     max-width: 730px;
 }
 #outils {
-  color: #6b7280;
-  font-weight: 80px;
-  font-size: 10px;
-  
+    color: #6b7280;
+    font-weight: 80px;
+    font-size: 10px;
+}
 
+
+
+    /* IA */
+
+/* Conteneur principal */
+.main-content {
+  background-color: #f4f6f9;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* 1. En-tête */
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.page-header h1 {
+  font-size: 24px;
+  color: #0c1324;
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.header-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.btn-secondary, .btn-primary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-secondary {
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  color: #111827;
+}
+
+.btn-primary {
+  background: #2563eb;
+  border: none;
+  color: #ffffff;
+}
+
+/* 2. Grille des 4 KPI */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.stat-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.stat-label {
+  display: block;
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 8px;
+}
+
+.stat-value {
+  font-size: 26px;
+  color: #0c1324;
+}
+
+.stat-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stat-icon.blue { background: #eff6ff; color: #2563eb; }
+.stat-icon.green { background: #ecfdf5; color: #10b981; }
+.stat-icon.orange { background: #fffbeb; color: #f59e0b; }
+
+/* 3. Barre de recherche et filtres */
+.filters-bar {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 14px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.search-box {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 8px 12px;
+  color: #6b7280;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 14px;
+}
+
+.filters-bar select {
+  padding: 9px 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #ffffff;
+  font-size: 13px;
+  color: #374151;
+}
+
+.btn-filter {
+  background: none;
+  border: none;
+  color: #2563eb;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0 8px;
+}
+
+/* 4. Tableau */
+.table-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.table-header {
+  padding: 18px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.table-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.table-title h2 { font-size: 16px; color: #0c1324; }
+
+.badge-count {
+  background: #f3f4f6;
+  color: #4b5563;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 99px;
+}
+
+.last-update { font-size: 12px; color: #9ca3af; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 13px;
+}
+
+th {
+  background: #f9fafb;
+  color: #6b7280;
+  font-weight: 600;
+  padding: 12px 16px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #f3f4f6;
+  color: #111827;
+}
+
+.sub-text {
+  display: block;
+  font-size: 12px;
+  color: #9ca3af;
+  margin-top: 2px;
+}
+
+/* Pastilles d'état */
+.status-badge {
+  padding: 4px 10px;
+  border-radius: 99px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-badge.service { background: #ecfdf5; color: #059669; }
+.status-badge.disponible { background: #eff6ff; color: #2563eb; }
+.status-badge.maintenance { background: #fffbeb; color: #d97706; }
+
+.btn-edit {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 12px;
+  cursor: pointer;
 }

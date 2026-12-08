@@ -8,18 +8,21 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 <body>
     <header>
         <h1 id="titre-h1"><span id="titre">IT</span> <span id="titre-manager">MANAGER</span></h1>
+    </header>
+    <div class="layout">
         <nav id="nav-bar">
             <p>ESPACE DE TRAVAIL</p>
             <div id="button">
-            <a href="#" class="button" id="accueil">Accueil</a>
-            <a href="#" class="button" id="equipements">Équipements</a>
-            <a href="#" class="button" id="collaborateurs">Collaborateurs & Affectations</a>
-            <a href="#" class="button" id="tickets">Tickets</a>
-            <a href="#" class="button" id="logiciels">Logiciels</a>
+            <a href="#" class="button active" id="accueil"><i data-lucide="home"></i>Accueil</a>
+            <a href="equipements.html" class="button" id="equipements"><i data-lucide="monitor"></i>Équipements</a>
+            <a href="collaborateurs.html" class="button" id="collaborateurs"><i data-lucide="users"></i>Collaborateurs & Affectations</a>
+            <a href="tickets.html" class="button" id="tickets"><i data-lucide="ticket"></i>Tickets</a>
+            <a href="logiciels.html" class="button" id="logiciels"><i data-lucide="layout-grid"></i>Logiciels</a>
             </div>
         <div class="nav-footer">
             <p class="nav-title">IT MANAGER</p>
@@ -27,7 +30,6 @@
             <p class="nav-version">Version 1.01</p>
         </div>
         </nav>
-    </header>
     <main>
         <div id="presentation">
             <h2 id="bienvenue">Bienvenue sur IT Manager</h2>
@@ -35,5 +37,8 @@
             <h3 id="outils">VOS OUTILS AU QUOTIDIEN</h3>
         </div> 
     </main>
+    <script>
+        lucide.createIcons();
+    </script>
 </body>
 </html>
